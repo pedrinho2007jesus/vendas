@@ -1,0 +1,42 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package com.mycompany.olamundo;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author pedro
+ */
+public class Olamundo {
+
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner (System.in);
+        
+        //entrada de dados
+       System.out.println("digite seu nome:");
+       String nome = sc.nextLine();
+       
+       System.out.println("digite o salario fixo.");
+       double salarioFixo = sc.nextDouble();
+       
+       System.out.println("digite o total de vendas do mes:");
+       double totalVendas = sc.nextDouble();
+       
+       //calculo
+       double comissao = totalVendas*0.15;
+       double salarioFinal = salarioFixo + comissao;
+       
+       //saida
+       System.out.println("resultado");
+       System.out.println("vendedor:" + nome);
+       System.out.println("salario fixo:R$" + salarioFixo);
+       System.out.println("salario final do mes:R$" + salarioFinal);
+       
+       sc.close();
+       
+    }
+}
